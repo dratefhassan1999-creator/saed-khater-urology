@@ -1,0 +1,3 @@
+*.docx
+.playwright-mcp/
+*.png
